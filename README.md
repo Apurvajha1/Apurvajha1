@@ -1,6 +1,6 @@
 ### Hi, I'm Apurvajha1
 
-I build privacy-first Android apps, offline-first web tools, and small browser games. Everything is built and shipped from a phone using Termux and GitHub Actions.
+I build privacy-first Android apps, offline-first web tools, and small browser games.
 
 **Website:** [apurvajha1.github.io](https://apurvajha1.github.io)
 
