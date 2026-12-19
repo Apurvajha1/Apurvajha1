@@ -1,39 +1,75 @@
 <div align="center">
+  <img src="./assets/profile-banner.svg" alt="Apurvajha1 — Privacy-first Android apps, offline-first civic tech & zero-build web games" width="100%" />
 
-# Hey, I'm Apurva Jha 👋
+  <br/><br/>
 
-**Student making Android apps, web tools, and small browser games.**
+  <a href="https://github.com/Apurvajha1?tab=repositories">
+    <img src="https://img.shields.io/badge/Focus-Android%20%26%20Web-38BDF8?style=flat-square&labelColor=0D0D11" alt="Focus" />
+  </a>
+  <a href="https://github.com/Apurvajha1/LumaTube/releases">
+    <img src="https://img.shields.io/badge/LumaTube-v1.3.0-818CF8?style=flat-square&labelColor=0D0D11" alt="LumaTube v1.3.0" />
+  </a>
+  <a href="https://apurvajha1.github.io/cgmsc-stock-finder/">
+    <img src="https://img.shields.io/badge/Civic%20Tech-Live%20Pages-34D399?style=flat-square&labelColor=0D0D11" alt="CGMSC Medicine Finder Live" />
+  </a>
+  <img src="https://img.shields.io/badge/Workflow-Mobile--First%20CI-C4B5FD?style=flat-square&labelColor=0D0D11" alt="Mobile-First CI" />
+</div>
 
-<a href="https://github.com/Apurvajha1"><img src="https://img.shields.io/badge/GitHub-Apurvajha1-000000?style=flat-square&logo=github" alt="GitHub" /></a>
+<br/>
 
+I build **privacy-first Android apps**, **offline-first public data dashboards**, and **zero-build retro web games** — engineered and shipped straight from a phone using **Termux**, **Git**, and **GitHub Actions**.
+
+<div align="center">
+  <img src="./assets/stack-pillars.svg" alt="Core Engineering Pillars" width="100%" />
 </div>
 
 ---
 
-### Featured Projects
+## Featured Projects
 
-| Project | What it is | Stack |
-| :--- | :--- | :--- |
-| **[AetherIsland](https://github.com/Apurvajha1/AetherIsland)** ([Site](https://apurvajha1.github.io/AetherIsland/)) | Pitch-black OLED Dynamic Island for Android 10–16 with fluid spring morphing, iOS 18-style music controls, and interactive satellite bubbles. Zero ads. | Kotlin · Jetpack Compose · Material 3 |
-| **[CGMSC Medicine Finder](https://github.com/Apurvajha1/cgmsc-stock-finder)** ([Live](https://apurvajha1.github.io/cgmsc-stock-finder/)) | Offline-first public health dashboard tracking essential medicine availability across 36 facilities and 7 districts with twice-daily GitHub Actions sync. | HTML/CSS/JS · GitHub Actions · Pages |
-| **Stumble Putt: Crown Royale** | Procedural 16-bit 1–4 player mini-golf elimination game with 120Hz physics, Web Audio chiptune SFX, and Discord Activity support. | Vanilla JS · Canvas · Web Audio |
-| **Pixel Mint Tycoon** | Retro underground coin-minting tycoon browser game built for mobile landscape play with procedural pixel art. | HTML/CSS/JS · PWA |
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[LumaTube](https://github.com/Apurvajha1/LumaTube)** | 100% on-device, account-free, ad-free long-form YouTube client for Android with AMOLED **Luma Glass** UI, SponsorBlock, Return YouTube Dislike, DeArrow, and offline Room caching. | Kotlin · Compose · Media3 `1.11.1` · NewPipeExtractor | [Release v1.3.0](https://github.com/Apurvajha1/LumaTube/releases) · [Site](https://apurvajha1.github.io/LumaTube/) |
+| **[AetherIsland](https://github.com/Apurvajha1/AetherIsland)** | Pitch-black OLED Dynamic Island overlay for Android featuring adaptive split bubbles, media session tracking, and multiple selectable themes. | Kotlin · Compose · AccessibilityService | [Repo](https://github.com/Apurvajha1/AetherIsland) · [Site](https://apurvajha1.github.io/AetherIsland/) |
+| **[CGMSC Medicine Finder](https://github.com/Apurvajha1/cgmsc-stock-finder)** | Offline-first civic-tech dashboard for checking essential medicine stock across 36 government hospital facilities in 7 districts, updated automatically twice a day via GitHub Actions. | HTML5 · CSS3 · Vanilla JS · GitHub Actions | [Live](https://apurvajha1.github.io/cgmsc-stock-finder/) · [Repo](https://github.com/Apurvajha1/cgmsc-stock-finder) |
+| **Stumble Putt: Crown Royale** | Procedural 16-bit 1–4 player party mini-golf game built with zero external assets and Web Audio API SFX. | Vanilla JS · Canvas · Web Audio API | Static Web |
+| **Pixel Mint Tycoon** | Retro underground coin-minting tycoon browser game built for mobile and desktop. | HTML5 · CSS3 · JS · PWA | Static Web |
 
-### What I Work With
+---
 
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Android-30D158?style=flat-square&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+## Tech Stack
 
-### GitHub Stats
+**Mobile & Android**
+
+![Kotlin](https://img.shields.io/badge/Kotlin-2.2-7F52FF?style=flat-square&logo=kotlin&logoColor=white&labelColor=0D0D11)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white&labelColor=0D0D11)
+![Android](https://img.shields.io/badge/Android-API%2026–36-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=0D0D11)
+![Room](https://img.shields.io/badge/Room%20%26%20DataStore-Offline-38BDF8?style=flat-square&labelColor=0D0D11)
+![Media3](https://img.shields.io/badge/AndroidX%20Media3-1.11.1-818CF8?style=flat-square&labelColor=0D0D11)
+
+**Web, Automation & Tooling**
+
+![HTML5](https://img.shields.io/badge/HTML5-Zero--Build-E34F26?style=flat-square&logo=html5&logoColor=white&labelColor=0D0D11)
+![CSS3](https://img.shields.io/badge/CSS3-Modern%20UI-1572B6?style=flat-square&logo=css3&logoColor=white&labelColor=0D0D11)
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0D0D11)
+![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0D0D11)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D0D11)
+![Termux](https://img.shields.io/badge/Termux-CLI%20Workflow-000000?style=flat-square&logo=gnubash&logoColor=white&labelColor=0D0D11)
+
+---
+
+## How I Ship
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Apurvajha1&show_icons=true&hide_border=true&bg_color=0d0e12&title_color=ffffff&text_color=98989f&icon_color=0a84ff" alt="Apurvajha1 GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apurvajha1&layout=compact&hide_border=true&bg_color=0d0e12&title_color=ffffff&text_color=98989f" alt="Top Languages" />
+  <img src="./assets/workflow-strip.svg" alt="Mobile-First Workflow: Termux to GitHub Actions to Releases and Pages" width="100%" />
+</div>
+
+- Every Android app compiles in the cloud via **GitHub Actions** and ships as a signed release APK on **GitHub Releases**.
+- Web dashboards and games stay **zero-build** — pure HTML, CSS, and vanilla JavaScript that load fast and work cleanly even on mobile networks.
+- Every project favors **local-first storage**, minimal permissions, and clear open-source documentation.
+
+---
+
+<div align="center">
+  <sub>Open-source, ad-free, and built in public · <a href="https://github.com/Apurvajha1">github.com/Apurvajha1</a></sub>
 </div>
